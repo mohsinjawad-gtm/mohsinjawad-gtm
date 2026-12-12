@@ -22,6 +22,19 @@
 
 Because he has carried a quota and managed a sales team, every system starts from what reps and managers actually need, not from what is easy to automate. His rule: *automate everything before the first message, never the relationship.* Nothing sends without a human approving it.
 
+### 🎁 Free resources
+
+> Everything here is free, MIT licensed, and import-ready. No API keys included.
+
+| | Resource | What you get |
+|---|---|---|
+| 🗺️ | **[Google Maps → AI-scored lead list](https://github.com/mohsinjawad-gtm/gtm-automation-toolkit/tree/main/n8n/01-google-maps-lead-scoring)** | n8n template: local businesses ranked by ICP fit, with quoted evidence and a drafted first line |
+| 📄 | **[Website → cited account brief](https://github.com/mohsinjawad-gtm/gtm-automation-toolkit/tree/main/n8n/02-website-account-brief)** | n8n template: a form reps use to get a pre-call brief where every fact cites its source |
+| 📥 | **[Inbound reply triage](https://github.com/mohsinjawad-gtm/gtm-automation-toolkit/tree/main/n8n/03-reply-triage)** | n8n template: replies labelled, logged and sent to Slack; unsubscribes always flagged |
+| 🧠 | **[Sales research prompt library](https://github.com/mohsinjawad-gtm/gtm-automation-toolkit/tree/main/prompts)** | 6 copy-paste prompts for ICP scoring, first lines, briefs, follow-ups and objections |
+
+<sub>👉 All in one repo: **[gtm-automation-toolkit](https://github.com/mohsinjawad-gtm/gtm-automation-toolkit)**. A ⭐ helps others find it.</sub>
+
 ### 🔀 A workflow I ship
 
 <div align="center">

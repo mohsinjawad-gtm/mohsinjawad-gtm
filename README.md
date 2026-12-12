@@ -24,16 +24,19 @@ Because he has carried a quota and managed a sales team, every system starts fro
 
 ### 🎁 Free resources
 
-> Everything here is free, MIT licensed, and import-ready. No API keys included.
+> Free n8n workflows that do the boring parts of outbound. Import, add your keys, done. Nothing ever sends without you.
 
-| | Resource | What you get |
+| | Resource | What it does for you |
 |---|---|---|
-| 🗺️ | **[Google Maps → AI-scored lead list](https://github.com/mohsinjawad-gtm/gtm-automation-toolkit/tree/main/n8n/01-google-maps-lead-scoring)** | n8n template: local businesses ranked by ICP fit, with quoted evidence and a drafted first line |
-| 📄 | **[Website → cited account brief](https://github.com/mohsinjawad-gtm/gtm-automation-toolkit/tree/main/n8n/02-website-account-brief)** | n8n template: a form reps use to get a pre-call brief where every fact cites its source |
-| 📥 | **[Inbound reply triage](https://github.com/mohsinjawad-gtm/gtm-automation-toolkit/tree/main/n8n/03-reply-triage)** | n8n template: replies labelled, logged and sent to Slack; unsubscribes always flagged |
-| 🧠 | **[Sales research prompt library](https://github.com/mohsinjawad-gtm/gtm-automation-toolkit/tree/main/prompts)** | 6 copy-paste prompts for ICP scoring, first lines, briefs, follow-ups and objections |
+| 📅 | **[Auto meeting-prep brief](https://github.com/mohsinjawad-gtm/gtm-automation-toolkit/tree/main/n8n/02-website-account-brief)** | 1 hour before any external call, a cited brief lands in your Slack DMs |
+| 🧲 | **[Hiring-signal radar](https://github.com/mohsinjawad-gtm/gtm-automation-toolkit/tree/main/n8n/04-hiring-signal-radar)** | Companies posting roles you care about, plus who to email, why now and what to say |
+| 👂 | **[Reddit intent radar](https://github.com/mohsinjawad-gtm/gtm-automation-toolkit/tree/main/n8n/05-reddit-intent-radar)** | Catches people asking for a tool or venting about a competitor, with a helpful reply idea |
+| 📥 | **[Reply triage + drafted answers](https://github.com/mohsinjawad-gtm/gtm-automation-toolkit/tree/main/n8n/03-reply-triage)** | Sorts replies, pings you about hot ones, drafts your answer in Gmail |
+| 🗺️ | **[Google Maps → ready-to-call leads](https://github.com/mohsinjawad-gtm/gtm-automation-toolkit/tree/main/n8n/01-google-maps-lead-scoring)** | Local businesses with emails, fit score, proof and a first line |
+| 📶 | **[Signal cheat sheet](https://github.com/mohsinjawad-gtm/gtm-automation-toolkit/blob/main/playbooks/signal-cheatsheet.md)** | Which signal, who to email, how long you've got, what to say |
+| 🧠 | **[Sales prompt library](https://github.com/mohsinjawad-gtm/gtm-automation-toolkit/tree/main/prompts)** | Copy-paste prompts for research, first lines, follow-ups and objections |
 
-<sub>👉 All in one repo: **[gtm-automation-toolkit](https://github.com/mohsinjawad-gtm/gtm-automation-toolkit)**. A ⭐ helps others find it.</sub>
+<sub>👉 All in one repo: **[gtm-automation-toolkit](https://github.com/mohsinjawad-gtm/gtm-automation-toolkit)**. Make.com versions coming soon. A ⭐ helps others find it.</sub>
 
 ### 🔀 A workflow I ship
 

@@ -1,38 +1,20 @@
-### Hi, I'm Mohsin 👋
+Hi, I'm Mohsin. I work in B2B sales and build automation for outbound: finding the right accounts, researching them, and getting a rep to a good first message faster.
 
-**Senior Automation & GTM Engineer.** I build outbound and sales-ops systems with **Apify, n8n, Clay and Claude** that find the right accounts, research them with evidence, and draft messages a person approves before anything is sent. I also build **AI video pipelines** that turn a topic into a finished vertical video.
+I still send my own InMails by hand. What I automate is everything before that.
 
-I came to engineering from sales, so I build automation the way reps actually use it.
+Based in Lahore, working with teams in the US, UK and Europe. Looking for automation and GTM engineering roles.
 
-[Website](https://mohsin55555.github.io) · [LinkedIn](https://www.linkedin.com/in/mohsinjawad/) · [Email](mailto:mohsin.salespro@gmail.com) · Open to remote automation / GTM engineering roles
+[mohsin55555.github.io](https://mohsin55555.github.io) / [LinkedIn](https://www.linkedin.com/in/mohsinjawad/) / mohsin.salespro@gmail.com
 
----
+## Working on
 
-#### What I've built (open source, tested)
+- [signal-to-pipeline](https://github.com/mohsin55555/signal-to-pipeline): pulls local businesses from Google Maps with Apify, reads their websites, and has Claude score each one and draft an opening line. Nothing gets sent. Everything lands in a sheet for a person to review.
+- [claude-gtm-automations](https://github.com/mohsin55555/claude-gtm-automations): small scripts for the work around outreach. Sorting replies, turning call transcripts into follow-ups, and account research that has to quote its sources.
+- [ai-shorts-factory](https://github.com/mohsin55555/ai-shorts-factory): give it a topic and it writes, voices and renders a short vertical video with captions.
+- [awesome-gtm-automation](https://github.com/mohsin55555/awesome-gtm-automation): the open-source tools I keep coming back to, and when each one is worth using.
 
-| Project | What it does |
-|---|---|
-| [**signal-to-pipeline**](https://github.com/mohsin55555/signal-to-pipeline) | Google Maps search → Apify crawl → rules → Claude fit score and opener → reviewed lead list. Spending caps on every run. |
-| [**claude-gtm-automations**](https://github.com/mohsin55555/claude-gtm-automations) | Reply triage, call follow-ups and evidence-backed account briefs, plus a Claude skill and an Apify MCP setup. |
-| [**ai-shorts-factory**](https://github.com/mohsin55555/ai-shorts-factory) | Topic → Claude script → ElevenLabs voice → FFmpeg → 1080×1920 video with captions. |
-| [**awesome-gtm-automation**](https://github.com/mohsin55555/awesome-gtm-automation) | A curated list of open-source tools for GTM automation and AI video, with when to use each. |
-
-#### How I build
-
-- **Rules before models.** Cheap filters handle the easy and risky cases; the LLM only sees what needs judgment.
-- **Evidence or nothing.** Personalization cites a real detail from the prospect, or stays empty.
-- **Costs have ceilings.** Every scraper run and model batch is capped.
-- **A person approves.** Systems prepare and rank; people decide what goes out.
-
-#### Stack
-
-**Data:** Apify · Clay · Sales Navigator · Apollo  
-**Orchestration:** n8n · Make · Zapier · webhooks & REST APIs  
-**AI:** Claude & Claude Code · OpenAI · MCP · Python  
-**Video:** FFmpeg · ElevenLabs · HeyGen · Runway
-
-#### Latest updates
+## Recently updated
 
 <!-- LATEST:START -->
-_Updated automatically by a GitHub Action._
+- 2026-12-12 first versions of the four repos above
 <!-- LATEST:END -->
